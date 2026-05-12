@@ -1,0 +1,5 @@
+flask
+redis
+flask-caching
+flask-session
+python-dotenv
